@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clients | Digital District</title>
+  <meta name="description" content="Brands Digital District works with across e-commerce, real estate, healthcare, fintech and hospitality." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="Digital District home"><img src="assets/logo.png" alt="Digital District" /></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="clients.html" class="nav__link active">Clients</a>
+        <a href="blog.html" class="nav__link">Blog</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <a href="contact.html" class="btn btn--primary nav__cta">Free Consultation</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__stripe"></div>
+      <div class="container">
+        <p class="crumbs"><a href="index.html">Home</a> / Clients</p>
+        <h1>Trusted by brands across <span class="hl">every industry</span></h1>
+        <p>From fast growing startups to established enterprises, we help businesses in the UAE and beyond grow online.</p>
+      </div>
+    </section>
+
+    <section class="section clients">
+      <div class="container">
+        <div class="tabs" role="tablist" id="clientTabs">
+          <button class="tab is-active" role="tab" data-filter="all">All</button>
+          <button class="tab" role="tab" data-filter="ecommerce">E-commerce</button>
+          <button class="tab" role="tab" data-filter="realestate">Real Estate</button>
+          <button class="tab" role="tab" data-filter="health">Healthcare</button>
+          <button class="tab" role="tab" data-filter="fintech">Fintech</button>
+          <button class="tab" role="tab" data-filter="hospitality">Hospitality</button>
+        </div>
+        <div class="client-grid" id="clientGrid">
+          <div class="client" data-cat="ecommerce"><span class="client__mark">S</span>ShopNest</div>
+          <div class="client" data-cat="ecommerce"><span class="client__mark">L</span>Luxora</div>
+          <div class="client" data-cat="ecommerce"><span class="client__mark">K</span>Kartify</div>
+          <div class="client" data-cat="realestate"><span class="client__mark">D</span>DuneHomes</div>
+          <div class="client" data-cat="realestate"><span class="client__mark">M</span>Marina Estates</div>
+          <div class="client" data-cat="realestate"><span class="client__mark">B</span>BayView</div>
+          <div class="client" data-cat="health"><span class="client__mark">C</span>CareWell</div>
+          <div class="client" data-cat="health"><span class="client__mark">V</span>VitaClinic</div>
+          <div class="client" data-cat="fintech"><span class="client__mark">P</span>PayZen</div>
+          <div class="client" data-cat="fintech"><span class="client__mark">F</span>FinEdge</div>
+          <div class="client" data-cat="hospitality"><span class="client__mark">A</span>Azure Hotels</div>
+          <div class="client" data-cat="hospitality"><span class="client__mark">O</span>Oasis Dining</div>
+        </div>
+        <div class="testimonial">
+          <p>“Digital District rebuilt our website and took over our ads. Within six months our online sales tripled. They feel like part of our own team.”</p>
+          <div class="testimonial__author">
+            <span class="avatar">SA</span>
+            <div><strong>Sara Ahmed</strong><span>Marketing Director, ShopNest</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo"><img src="assets/logo.png" alt="Digital District" /></a>
+        <p>A data driven agency helping businesses grow through technology, marketing and AI.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#development">Development</a></li>
+          <li><a href="services.html#seo">SEO Services</a></li>
+          <li><a href="services.html#performance">Performance Marketing</a></li>
+          <li><a href="services.html#design">Design Services</a></li>
+          <li><a href="services.html#ai">AI Automation</a></li>
+          <li><a href="services.html#outsourcing">Outsourcing Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul class="footer__contact">
+          <li>Office 1204, Bay Square,<br />Business Bay, Dubai, UAE</li>
+          <li><a href="tel:+971400000000">+971 4 000 0000</a></li>
+          <li><a href="mailto:hello@digitaldistrict.ae">hello@digitaldistrict.ae</a></li>
+        </ul>
+        <form class="newsletter" id="newsletter"><input type="email" placeholder="Your email" aria-label="Email for newsletter" required /><button type="submit" aria-label="Subscribe">&rarr;</button></form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>&copy; <span id="year"></span> Digital District. All rights reserved.</span>
+        <div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
