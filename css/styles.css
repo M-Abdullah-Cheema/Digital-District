@@ -198,6 +198,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* ===== Sections ===== */
 .section { padding: 100px 0; }
+.section:has(+ .cta) { padding-bottom: 28px; }
+main > .section:last-child { padding-bottom: 56px; }
 .section__head { text-align: center; max-width: 680px; margin: 0 auto 52px; }
 .section__head h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; letter-spacing: -.01em; }
 .section__head p { color: var(--muted); font-size: 17px; }
@@ -269,10 +271,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 /* ===== CTA ===== */
-.cta { padding: 0; background: linear-gradient(var(--bg-soft) 50%, var(--white) 50%); }
+.cta { padding: 0 0 8px; background: transparent; }
 .cta__inner {
   display: flex; align-items: center; justify-content: space-between; gap: 30px;
-  padding: 52px 60px; border-radius: var(--radius-lg); color: var(--white);
+  padding: 28px 48px; border-radius: var(--radius-lg); color: var(--white);
   background: var(--blue); position: relative; overflow: hidden;
 }
 .cta__inner::after {
@@ -326,7 +328,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .form-note.err { color: #e5484d; }
 
 /* ===== Footer ===== */
-.footer { background: var(--navy-900); color: #c3c8ee; padding-top: 80px; }
+.footer { background: var(--navy-900); color: #c3c8ee; padding-top: 48px; }
 .footer--slim { padding-top: 0; }
 .footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.3fr; gap: 40px; padding-bottom: 60px; }
 .footer__logo { display: inline-block; padding: 6px 14px; border-radius: 14px; background: var(--white); margin-bottom: 18px; }
@@ -439,7 +441,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
   .stats__grid { grid-template-columns: repeat(2, 1fr); row-gap: 30px; }
   .contact__grid { grid-template-columns: 1fr; gap: 40px; }
-  .cta__inner { flex-direction: column; text-align: center; padding: 44px 28px; }
+  .cta__inner { flex-direction: column; text-align: center; padding: 28px 24px; }
   .section__head--row { flex-direction: column; align-items: flex-start; }
   .about-grid, .values { grid-template-columns: 1fr; }
   .job { flex-direction: column; align-items: flex-start; }
