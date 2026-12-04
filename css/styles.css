@@ -293,6 +293,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .post__thumb--1 { background: linear-gradient(135deg, var(--blue), #4b5cf0); }
 .post__thumb--2 { background: linear-gradient(135deg, var(--navy), var(--blue)); }
 .post__thumb--3 { background: linear-gradient(135deg, var(--green-600), var(--blue)); }
+.post__thumb--4 { background: linear-gradient(135deg, #1230c4, var(--green-600)); }
+.post__thumb--5 { background: linear-gradient(135deg, var(--navy-900), #1fdb9b); }
+.post__thumb--6 { background: linear-gradient(135deg, #1747d6, #0e8f8a); }
 .post__thumb span { position: absolute; left: 20px; bottom: 20px; padding: 6px 14px; border-radius: 999px; background: var(--green); color: var(--navy); font-size: 13px; font-weight: 600; }
 .post__body { padding: 26px 26px 30px; }
 .post time { font-size: 13px; color: var(--muted); }
@@ -381,7 +384,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .article { max-width: 760px; margin: 0 auto 72px; padding-top: 12px; }
 .article h2 { font-size: clamp(26px, 3vw, 34px); }
+.article h3 { font-size: 20px; margin-top: 1.4em; color: var(--ink); }
+.article .byline { color: var(--muted); font-size: 14px; margin-bottom: 1.2em; }
 .article p, .article li { color: var(--muted); font-size: 16.5px; }
+.article a { color: var(--blue); font-weight: 600; }
+.article a:hover { color: var(--green-600); }
 .article ul { list-style: disc; padding-left: 20px; margin-bottom: 1em; }
 .article li { margin-bottom: 8px; }
 .prose { max-width: 760px; }
